@@ -7,7 +7,7 @@ app.get('/', (req, res) => {
 });
 
 app.get('/health', (req, res) => {
-  res.status(500).json({ status: 'unhealthy' });  // BROKEN intentionally
+  res.status(200).json({ status: 'healthy' });
 });
 
 app.listen(PORT, () => {
